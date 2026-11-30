@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Catatan: entry ini untuk bounty make.fun "Make the best survival game" (best-survival-game-20261130-2200). Game EMBERHOLD — Penjaga Api Terakhir: survival top-down 2D di mana cahaya api perapian adalah pertahanan utama melawan wraith abu di malam hari. Dibangun dengan skill brainstorming (konsep), implement, ui-taste, dan code-review; entrypoint main.ts stdlib-only; game diverifikasi live di headless Chrome (self-test + screenshot) sebelum submit.
